@@ -49,6 +49,7 @@ export default function PrivacyPolicy() {
             <li>Robert Downey Jr Fake Call</li>
             <li>Stephen Curry Fake Video Call</li>
             <li>John Cena Fake Video Call</li>
+            <li>Sweet Little Ant</li>
           </ol>
 
           <p className="mt-4 leading-7 text-slate-600">
@@ -98,6 +99,9 @@ export default function PrivacyPolicy() {
             The Apps may use third-party services that process information
             according to their own privacy policies. These services may
             include Google AdMob and Google Play services.
+          </p>
+          <p className="mt-4 leading-7 text-slate-600">
+            For optional in-app purchases, transactions are processed securely through Google Play Billing. We do not receive or store your credit card or banking information; only non-personal purchase confirmation tokens and order identifiers are used to grant purchased digital items.
           </p>
 
           <h2 className="mt-10 text-2xl font-bold">
